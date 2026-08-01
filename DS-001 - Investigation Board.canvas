@@ -1,0 +1,40 @@
+{
+	"nodes":[
+		{"id":"037dbc4c181dc06a","type":"text","text":"###### 👤 Golpista: [lexiqzk]","x":-727,"y":-700,"width":224,"height":50,"color":"1"},
+		{"id":"429eef4f4f7c84ce","type":"text","text":"###### 📦 Payload: Shadowvale.jar","x":-1567,"y":-700,"width":283,"height":50,"color":"1"},
+		{"id":"b9ca96fd53509505","type":"file","file":"DS - 001 Shadowvale/02 - Social Engineering.md","x":-815,"y":-1200,"width":400,"height":400},
+		{"id":"267b458ea962d01b","type":"text","text":"###### 🎮 Isca: Minecraft","x":-1348,"y":-1100,"width":190,"height":60,"color":"5"},
+		{"id":"93b775b27e3bee78","type":"text","text":"###### ⚙️ Facilitadores: TLauncher / Fabric","x":-1627,"y":-920,"width":343,"height":60,"color":"5"},
+		{"id":"b85cff8d861b7022","type":"text","text":"###### 🌐 IP Falso: [163.5.102.220]","x":-248,"y":-920,"width":268,"height":60,"color":"1"},
+		{"id":"a8316c0b1cd016ff","type":"text","text":"###### 🔒 Arquivo Oculto: p.bin (AES)","x":-2260,"y":-705,"width":307,"height":60,"color":"1"},
+		{"id":"64c66451f15352ae","type":"file","file":"_assets/images/Prova_2.png","x":-2400,"y":-498,"width":628,"height":516},
+		{"id":"1e1ce28f35017ad3","type":"file","file":"DS - 001 Shadowvale/04 - Malware Analysis.md","x":-1627,"y":-400,"width":400,"height":400,"color":"4"},
+		{"id":"57c1c317bfde5a2e","type":"file","file":"DS - 001 Shadowvale/06 - Hypotheses.md","x":-1060,"y":0,"width":400,"height":400,"color":"4"},
+		{"id":"583e6fac187b1b7c","type":"file","file":"DS - 001 Shadowvale/07 - Conclusion.md","x":-380,"y":0,"width":400,"height":400,"color":"4"},
+		{"id":"d48f83d77431a90e","type":"file","file":"_assets/images/Prova_1.png","x":-1013,"y":-440,"width":797,"height":320},
+		{"id":"9b9a20140b8718cc","type":"file","file":"_assets/images/Prova_3.png","x":-2379,"y":-1140,"width":587,"height":376},
+		{"id":"57253a8b5bc1bc88","type":"file","file":"_assets/images/Prova_4.png","x":220,"y":-1067,"width":571,"height":354},
+		{"id":"4b2bb8b72c523882","type":"file","file":"DS - 001 Shadowvale/00 - Overview.md","x":120,"y":-675,"width":980,"height":1160},
+		{"id":"e1de2ec8da06a063","type":"text","text":"###### 💀 Objetivo Final: Extorsão / Chantagem","x":-2085,"y":170,"width":377,"height":60,"color":"6"},
+		{"id":"c2057c98755499a4","type":"text","text":"###### ☠️ javaw.exe","x":-2720,"y":-705,"width":164,"height":60,"color":"1"},
+		{"id":"26fd752037139321","type":"text","text":"📟 PowerShell (Hidden / RunAs)","x":-2783,"y":-982,"width":291,"height":60,"color":"5"}
+	],
+	"edges":[
+		{"id":"2658cffc8432a023","fromNode":"429eef4f4f7c84ce","fromSide":"bottom","toNode":"64c66451f15352ae","toSide":"top","label":"Momento do envio do payload"},
+		{"id":"f3d58a3d14e61978","fromNode":"037dbc4c181dc06a","fromSide":"top","toNode":"b9ca96fd53509505","toSide":"bottom","label":"Utiliza tática de:"},
+		{"id":"f98be6277d7c6124","fromNode":"037dbc4c181dc06a","fromSide":"left","toNode":"267b458ea962d01b","toSide":"right","label":"Usa como Isca\n\n"},
+		{"id":"d1fcc17471e05460","fromNode":"037dbc4c181dc06a","fromSide":"left","toNode":"429eef4f4f7c84ce","toSide":"right","label":"Envia via chat"},
+		{"id":"37dab7510fb05de1","fromNode":"93b775b27e3bee78","fromSide":"bottom","toNode":"429eef4f4f7c84ce","toSide":"top","label":"Exige para execução"},
+		{"id":"1151aeeef8bbc5a4","fromNode":"037dbc4c181dc06a","fromSide":"right","toNode":"b85cff8d861b7022","toSide":"bottom","label":"Fornece infraestrutura"},
+		{"id":"eff3a52a579e61af","fromNode":"037dbc4c181dc06a","fromSide":"bottom","toNode":"d48f83d77431a90e","toSide":"top","label":"Primeira abordagem"},
+		{"id":"ddebdc31054e81f2","fromNode":"429eef4f4f7c84ce","fromSide":"left","toNode":"a8316c0b1cd016ff","toSide":"right","label":"Contém payload oculto"},
+		{"id":"927341741ac2ba9c","fromNode":"429eef4f4f7c84ce","fromSide":"bottom","toNode":"1e1ce28f35017ad3","toSide":"top","label":"Analisado em"},
+		{"id":"cfa81352a0eb16b0","fromNode":"1e1ce28f35017ad3","fromSide":"right","toNode":"57c1c317bfde5a2e","toSide":"left","label":"Gera"},
+		{"id":"04e6cfc8c92a6951","fromNode":"57c1c317bfde5a2e","fromSide":"right","toNode":"583e6fac187b1b7c","toSide":"left","label":"Leva a"},
+		{"id":"522323927c6ca140","fromNode":"93b775b27e3bee78","fromSide":"left","toNode":"9b9a20140b8718cc","toSide":"right"},
+		{"id":"9408c234b73be87c","fromNode":"b85cff8d861b7022","fromSide":"right","toNode":"57253a8b5bc1bc88","toSide":"left","label":"Envio do IP"},
+		{"id":"da1c52c3a373de6a","fromNode":"57c1c317bfde5a2e","fromSide":"left","toNode":"e1de2ec8da06a063","toSide":"right","label":"Relatos apontam para"},
+		{"id":"5bc9a79429438a3f","fromNode":"a8316c0b1cd016ff","fromSide":"left","toNode":"c2057c98755499a4","toSide":"right"},
+		{"id":"f34fce86468df48e","fromNode":"26fd752037139321","fromSide":"bottom","toNode":"c2057c98755499a4","toSide":"top","label":"Executa via"}
+	]
+}
