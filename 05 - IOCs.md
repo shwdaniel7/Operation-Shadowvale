@@ -23,7 +23,7 @@
 
 | Indicador       | Tipo          | Contexto                                                                                                                     |
 | :-------------- | :------------ | :--------------------------------------------------------------------------------------------------------------------------- |
-| `193.5.102.220` | IPv4          | IP fornecido pelo atacante sob o pretexto de ser o servidor de Minecraft. Possível infraestrutura de C2 (Command & Control). |
+| `163.5.102.220` | IPv4          | IP fornecido pelo atacante sob o pretexto de ser o servidor de Minecraft. Possível infraestrutura de C2 (Command & Control). |
 | Indicador       | Tipo          | Contexto                                                                                                                     |
 | `lexiqzk`       | Conta Discord | Handle utilizado para a abordagem de engenharia social (provável conta comprometida).                                        |
 
