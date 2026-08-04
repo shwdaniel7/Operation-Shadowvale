@@ -22,4 +22,4 @@
 - **[31/07/2026] - [00:45]:** 🛑 **Interrupção:** Suspeitando da abordagem, a execução é abortada. O arquivo é isolado, o servidor é testado (inexistente) e o usuário é denunciado.
 
 
-- **[DATA DA SUA ANÁLISE]:** 🔍 **Início da Investigação:** Upload do hash no VirusTotal e início da análise estática do JAR.
+- **[31/07/2026]:** 🔍 **Início da Investigação:** Upload do hash no VirusTotal e início da análise estática do JAR.
