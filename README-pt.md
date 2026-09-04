@@ -7,6 +7,9 @@ Bem-vindo ao dossiê de investigação da **Operação Shadowvale**.
 
 Este repositório apresenta um estudo de caso sobre uma campanha de engenharia social direcionada a jogadores de Minecraft via Discord. O objetivo identificado foi a distribuição de um *malware loader* ofuscado, desenvolvido em Java.
 
+> [!tip] Visualização recomendada
+> Para uma melhor experiência de leitura e visualização dos recursos, recomenda-se baixar o repositório e abrir os arquivos no [Obsidian](https://obsidian.md/).
+
 ## Navegação do dossiê
 
 | Documento | Conteúdo |
