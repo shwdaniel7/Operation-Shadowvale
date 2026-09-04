@@ -1,9 +1,9 @@
-# Fatos vs. Hipóteses
+# Fatos e hipóteses
 
 > [!info] Metodologia
 > Para evitar viés de confirmação durante a investigação, este documento separa estritamente os artefatos e comportamentos comprovados (via análise estática) das suposições sobre o comportamento final do malware (Stage 2).
 
-## ✅ Fatos Confirmados (Evidências e Análise)
+## Fatos confirmados | Evidências e análise
 O que sabemos com 100% de certeza após a conclusão da análise estática (Stage 1):
 
 - **Vetor de Entrada:** O arquivo foi entregue diretamente via chat do Discord sob o pretexto de ser um mod de Minecraft.
@@ -15,7 +15,7 @@ O que sabemos com 100% de certeza após a conclusão da análise estática (Stag
 
 ---
 
-## 🕵️ Hipóteses (Stage 2 e Objetivo Final)
+## Hipóteses | Stage 2 e objetivo final
 O que suspeitamos que o payload final (`javaw.exe`) faça, pendente de análise dinâmica ou engenharia reversa profunda, apoiado por inteligência de fontes abertas (OSINT):
 
 > [!warning] Hipótese 1: O payload final é um Info Stealer

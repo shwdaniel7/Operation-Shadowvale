@@ -1,9 +1,9 @@
-# Registro de Evidências
+# Registro de evidências
 
-> [!info]
-> Este documento centraliza todas as capturas de tela e artefatos visuais coletados durante o incidente.
+> [!info] Escopo do registro
+> Este documento centraliza as capturas de tela e os artefatos visuais coletados durante o incidente.
 
-## Evidência 01: Primeiro Contato
+## Evidência 01 | Primeiro contato
 O atacante iniciou a abordagem de forma amigável, buscando criar um vínculo.
 
 ![[Prova_1.png]]
@@ -11,7 +11,7 @@ O atacante iniciou a abordagem de forma amigável, buscando criar um vínculo.
 
 ---
 
-## Evidência 02: Envio do Payload
+## Evidência 02 | Envio do payload
 Momento exato em que o atacante envia o arquivo malicioso disfarçado de mod de Minecraft.
 
 ![[Prova_2.png]]
@@ -19,7 +19,7 @@ Momento exato em que o atacante envia o arquivo malicioso disfarçado de mod de 
 
 ---
 
-## Evidência 03: Engenharia Social (TLauncher)
+## Evidência 03 | Engenharia social (TLauncher)
 Para garantir que o arquivo seria executado corretamente no ambiente da vítima, o atacante instrui o uso de softwares específicos.
 
 ![[Prova_3.png]]
@@ -27,7 +27,7 @@ Para garantir que o arquivo seria executado corretamente no ambiente da vítima,
 
 ---
 
-## Evidência 04: Infraestrutura (IP)
+## Evidência 04 | Infraestrutura (IP)
 O atacante fornece um IP de um servidor que, após testes, provou-se inexistente ou inativo.
 
 ![[Prova_4.png]]

@@ -1,9 +1,9 @@
-# Cadeia de Engenharia Social
+# Cadeia de engenharia social
 
-> [!abstract] Resumo da Tática
-> O atacante utilizou uma abordagem de longo prazo (construção de relacionamento) em vez de um ataque de *phishing* em massa. A isca foi altamente segmentada, utilizando o ecossistema de mods do jogo Minecraft para mascarar a entrega e execução de um artefato suspeito.
+> [!abstract] Resumo da tática
+> O atacante utilizou uma abordagem de longo prazo, baseada na construção de relacionamento, em vez de um ataque de *phishing* em massa. A isca foi altamente segmentada e utilizou o ecossistema de mods do Minecraft para mascarar a entrega e a execução de um artefato suspeito.
 
-## 🔗 Fluxo do Ataque (Kill Chain)
+## Fluxo do ataque (*Kill Chain*)
 
 Abaixo está o mapeamento das fases da engenharia social utilizadas pelo atacante:
 
@@ -26,7 +26,7 @@ graph TD
 
 ---
 
-## 🧠 Análise Tática (TTPs)
+## Análise tática (TTPs)
 
 Por que o atacante tomou essas decisões? Aqui está a análise do comportamento:
 
@@ -40,7 +40,7 @@ Por que o atacante tomou essas decisões? Aqui está a análise do comportamento
 
 ---
 
-## 🚩 Red Flags (Sinais de Alerta)
+## Sinais de alerta
 Durante a interação, alguns comportamentos levantaram suspeitas e levaram à interrupção do ataque:
 
 1. **Urgência/Necessidade:** A insistência de que *apenas* com aquele arquivo específico seria possível jogar.

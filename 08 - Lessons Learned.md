@@ -1,6 +1,6 @@
-# Lições Aprendidas (Lessons Learned)
+# Lições aprendidas
 
-> [!quote] 
+> [!quote]
 > "A melhor defesa contra a engenharia social é a conscientização e a verificação metódica."
 
 Abaixo estão as principais lições extraídas deste estudo de caso, que servem como diretrizes de segurança pessoal e corporativa:

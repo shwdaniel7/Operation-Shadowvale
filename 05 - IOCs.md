@@ -1,9 +1,9 @@
-# Indicadores de Comprometimento (IOCs)
+# Indicadores de comprometimento (IOCs)
 
-> [!info] 
+> [!info] Finalidade
 > Esta lista contém os artefatos técnicos extraídos durante a análise estática do *Loader* (Stage 1) e da infraestrutura fornecida pelo atacante. Estes indicadores podem ser utilizados para regras de detecção em SIEM, EDR ou Firewalls.
 
-## 📄 Arquivos e Hashes
+## Arquivos e hashes
 
 | Nome do Arquivo                | Tipo   | SHA256                                                             | Observação                                     |
 | :----------------------------- | :----- | :----------------------------------------------------------------- | :--------------------------------------------- |
@@ -11,7 +11,7 @@
 | `p.bin`                        | `.bin` | *(Criptografado)*                                                  | Payload interno (Tamanho: ~5.99 MB).           |
 | `javaw.exe`                    | `.exe` | *(Desconhecido - Não executado)*                                   | Payload final (Stage 2) após descriptografia.  |
 
-## 💻 Artefatos de Host (Sistema Operacional)
+## Artefatos de host | Sistema operacional
 
 | Indicador | Tipo | Contexto |
 | :--- | :--- | :--- |
@@ -19,15 +19,14 @@
 | `.mc-cache\javaw.exe` | Caminho de Arquivo | Localização onde o Stage 2 é persistido no disco. |
 | `powershell.exe -WindowStyle Hidden -Verb RunAs` | Linha de Comando | Comando utilizado pelo arquivo Java para executar o Stage 2 de forma invisível e com privilégios administrativos. |
 
-## 🌐 Rede (Network)
+## Rede
 
 | Indicador       | Tipo          | Contexto                                                                                                                     |
 | :-------------- | :------------ | :--------------------------------------------------------------------------------------------------------------------------- |
 | `163.5.102.220` | IPv4          | IP fornecido pelo atacante sob o pretexto de ser o servidor de Minecraft. Possível infraestrutura de C2 (Command & Control). |
-| Indicador       | Tipo          | Contexto                                                                                                                     |
 | `lexiqzk`       | Conta Discord | Handle utilizado para a abordagem de engenharia social (provável conta comprometida).                                        |
 
-## 🛠️ Táticas MITRE ATT&CK Observadas
+## Táticas MITRE ATT&CK observadas
 
 O comportamento do artefato mapeia para as seguintes táticas e técnicas do framework MITRE ATT&CK:
 
