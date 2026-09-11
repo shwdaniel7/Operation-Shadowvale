@@ -1,9 +1,9 @@
-# DS-001 | Operação Shadowvale
+# DS-001 | Fake Minecraft Mod Loader
 
 [![Português](https://img.shields.io/badge/Language-Português-green)](README-pt.md)
 [![English](https://img.shields.io/badge/Language-English-blue)](README.md)
 
-Bem-vindo ao dossiê de investigação da **Operação Shadowvale**. 
+Bem-vindo ao dossiê de investigação da **DS-001 | Fake Minecraft Mod Loader**. 
 
 Este repositório apresenta um estudo de caso sobre uma campanha de engenharia social direcionada a jogadores de Minecraft via Discord. O objetivo identificado foi a distribuição de um *malware loader* ofuscado, desenvolvido em Java.
 

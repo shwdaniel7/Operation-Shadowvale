@@ -1,8 +1,8 @@
 ---
 id: DS-001
-title: Operation Shadowvale
+title: Fake Minecraft Mod Loader
 status: 🟡 Em análise
-date: 2024-05-20
+date: 2026-07-31
 incident_date:
   - 28/07/2026 até 31/07/2026
 tags:
@@ -11,7 +11,7 @@ tags:
   - malware-analysis
   - discord
 ---
-# DS-001 | Operation Shadowvale
+# DS-001 | Fake Minecraft Mod Loader
 
 > [!info] Resumo Executivo
 > Este documento detalha a investigação de uma tentativa de ataque via engenharia social ocorrida na plataforma Discord. O atacante utilizou a confiança construída através de interações sobre jogos (Minecraft) para tentar induzir a execução de um arquivo possivelmente malicioso, disfarçado de modificação (mod).

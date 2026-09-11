@@ -21,8 +21,8 @@ O que suspeitamos que o payload final (`javaw.exe`) faça, pendente de análise 
 > [!warning] Hipótese 1: O payload final é um Info Stealer
 > Devido ao vetor de ataque (Discord/Jogos) e ao comportamento do *Loader*, é altamente provável que o objetivo do `javaw.exe` seja roubar tokens de sessão do Discord, senhas salvas no navegador e carteiras de criptomoedas.
 
-> [!warning] Hipótese 2: Comunicação Externa (C2)
-> O IP fornecido pelo atacante (`193.5.102.220`) sob a desculpa de ser um "servidor de Minecraft" é, muito provavelmente, o endereço do servidor de Comando e Controle (C2) para onde os dados roubados seriam exfiltrados.
+> [!warning] Hipótese 2: O IP fornecido é um *Decoy* (provavelmente não é o C2)
+> O IP (`163.5.102.220`) foi entregue como "servidor de Minecraft" apenas para completar a narrativa e legitimar a execução do artefato. Um C2 real não é revelado à vítima — ele estaria embutido/cifrado no payload (`p.bin`) ou nas strings AES do *loader*, resolvido apenas em runtime.
 
 > [!danger] Hipótese 3: Objetivo Final (Extorsão e Doxxing)
 > Com base em inteligência de fontes abertas (OSINT - relatos no Reddit e Discord) e testemunhos de outras vítimas, o objetivo final desta campanha não é apenas o roubo financeiro direto. O *modus operandi* conhecido deste grupo envolve:

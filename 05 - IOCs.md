@@ -8,7 +8,7 @@
 | Nome do Arquivo                | Tipo   | SHA256                                                             | Observação                                     |
 | :----------------------------- | :----- | :----------------------------------------------------------------- | :--------------------------------------------- |
 | `shadowvale-1.0.0-release.jar` | `.jar` | `88b49b04b394d30ece4d4a30184d9d6a9ab4d623a1dee0c376a862702013b172` | Arquivo inicial enviado via Discord (Dropper). |
-| `p.bin`                        | `.bin` | *(Criptografado)*                                                  | Payload interno (Tamanho: ~5.99 MB).           |
+| `p.bin`                        | `.bin` | *(Hash não extraído)*                                             | Payload interno (Tamanho: ~5.99 MB). Hash não computado pois o arquivo é armazenado criptografado e a amostra não foi detonada. |
 | `javaw.exe`                    | `.exe` | *(Desconhecido - Não executado)*                                   | Payload final (Stage 2) após descriptografia.  |
 
 ## Artefatos de host | Sistema operacional
@@ -23,7 +23,7 @@
 
 | Indicador       | Tipo          | Contexto                                                                                                                     |
 | :-------------- | :------------ | :--------------------------------------------------------------------------------------------------------------------------- |
-| `163.5.102.220` | IPv4          | IP fornecido pelo atacante sob o pretexto de ser o servidor de Minecraft. Possível infraestrutura de C2 (Command & Control). |
+| `163.5.102.220` | IPv4          | IP fornecido pelo atacante sob o pretexto de ser o servidor de Minecraft. Provável *decoy* de engenharia social (C2 real embutido/cifrado no payload). |
 | `lexiqzk`       | Conta Discord | Handle utilizado para a abordagem de engenharia social (provável conta comprometida).                                        |
 
 ## Táticas MITRE ATT&CK observadas
