@@ -14,7 +14,7 @@
 
 | Where | What |
 | :--- | :--- |
-| 🌐 [**Live writeup (GitHub Pages)**](https://shwdaniel7.github.io/minecraft-mod-java-loader-analysis/) | Long-form, styled article with detection guidance and YARA rule |
+| 🌐 [**Live writeup (GitHub Pages)**](https://shwdaniel7.github.io/minecraft-mod-java-loader-analysis/) | Long-form, styled article with detection guidance and an example YARA rule |
 | 📁 [**Investigation dossier (Obsidian vault)**](00%20-%20Overview.md) | The full, section-by-section record of the case |
 
 ## 🎯 The case in a nutshell
@@ -45,7 +45,7 @@ compromised, and the sample was shared with the security community for detection
 │   ├── _layouts/default.html
 │   ├── assets/css/main.css
 │   ├── assets/images/             → writeup screenshots
-│   ├── yara/DS-001_loader.yar     → YARA detection rule
+│   ├── yara/DS-001_loader.yar     → example YARA rule (post-investigation)
 │   └── index.md                   → the long-form writeup
 ├── Medium-DS-001.md               → condensed Medium draft + publishing guide
 ├── _assets/images/                → original evidence screenshots (Obsidian vault)
@@ -82,4 +82,4 @@ compromised, and the sample was shared with the security community for detection
 ## 🛠️ Tools & methods
 
 Static analysis (no detonation): VirusTotal, MalwareBazaar (abuse.ch), JAR/ZIP inspection,
-Java decompilation, MITRE ATT&CK mapping, YARA rule authoring.
+Java decompilation, MITRE ATT&CK mapping.

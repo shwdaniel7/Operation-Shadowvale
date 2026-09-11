@@ -275,10 +275,12 @@ loader's own behavior:
 
 ## 6. Detection & MITRE ATT&CK {#detection}
 
-### 6.1 YARA rule
+### 6.1 Example detection rule (YARA)
 
-A detection rule for the loader is available in this repository:
-[`yara/DS-001_loader.yar`](yara/DS-001_loader.yar).
+The following rule is a **post-investigation example** derived from the observed
+indicators of this loader. It was **not part of the original analysis and was not validated**
+against a sample corpus — treat it as a starting point and test it before deployment. The
+full version is in [`yara/DS-001_loader.yar`](yara/DS-001_loader.yar).
 
 ```yara
 // docs/yara/DS-001_loader.yar (abridged)

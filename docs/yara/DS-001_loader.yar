@@ -1,19 +1,19 @@
 /*
  * DS-001 | Fake Minecraft Mod Loader
- * YARA rule for the obfuscated Java loader distributed as a fake Minecraft mod.
+ * EXAMPLE detection rule, derived from the observed indicators of the obfuscated
+ * Java loader distributed as a fake Minecraft mod.
  *
- * Distribution vectors:
- *   - Direct file transfer on Discord chat ("shadowvale-1.0.0-release.jar")
- *   - Social engineering using the Minecraft modding ecosystem (Fabric/TLauncher)
- *
- * Guidance:
+ * IMPORTANT:
+ *   - This rule is a post-investigation suggestion, NOT part of the original
+ *     analysis. It was not validated against a corpus of samples (no false
+ *     positive/negative testing was performed).
  *   - A JAR is a ZIP archive. Local file headers store entry names UNCOMPRESSED,
  *     so entry-name strings can be matched directly without a zip-decoder.
  *   - The PowerShell invocation and AES configuration live inside compressed
  *     class files (com/example/trace/*), and thus require a YARA implementation
  *     able to scan inside archives to be matched via $a/$b.
  *
- * The rule below matches on the observable ZIP structure (entry names) of the
+ * The rule matches on the observable ZIP structure (entry names) of the
  * artifact. Tighten "condition" depending on your engine capabilities.
  */
 

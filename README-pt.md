@@ -14,7 +14,7 @@
 
 | Onde | O quê |
 | :--- | :--- |
-| 🌐 [**Writeup (GitHub Pages)**](https://shwdaniel7.github.io/minecraft-mod-java-loader-analysis/) | Artigo completo e estilizado, com guia de detecção e regra YARA |
+| 🌐 [**Writeup (GitHub Pages)**](https://shwdaniel7.github.io/minecraft-mod-java-loader-analysis/) | Artigo completo e estilizado, com guia de detecção e exemplo de regra YARA |
 | 📁 [**Dossiê de investigação (vault Obsidian)**](00%20-%20Overview.md) | O registro completo, seção por seção, do caso |
 
 ## 🎯 O caso em resumo
@@ -45,7 +45,7 @@ comprometido e a amostra foi compartilhada com a comunidade de segurança para d
 │   ├── _layouts/default.html
 │   ├── assets/css/main.css
 │   ├── assets/images/             → screenshots do writeup
-│   ├── yara/DS-001_loader.yar     → regra de detecção YARA
+│   ├── yara/DS-001_loader.yar     → exemplo de regra YARA (pós-investigação)
 │   └── index.md                   → o writeup completo
 ├── Medium-DS-001.md               → draft condensado do Medium + guia de publicação
 ├── _assets/images/                → evidências originais (vault Obsidian)
@@ -82,4 +82,4 @@ comprometido e a amostra foi compartilhada com a comunidade de segurança para d
 ## 🛠️ Ferramentas e métodos
 
 Análise estática (sem detonação): VirusTotal, MalwareBazaar (abuse.ch), inspeção de
-JAR/ZIP, descompilação Java, mapeamento MITRE ATT&CK, autoria de regra YARA.
+JAR/ZIP, descompilação Java, mapeamento MITRE ATT&CK.
