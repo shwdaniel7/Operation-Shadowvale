@@ -1,0 +1,6 @@
+# OS junk
+Thumbs.db
+.DS_Store
+
+# Personal Medium draft (local only, not versioned)
+Medium-DS-001.md

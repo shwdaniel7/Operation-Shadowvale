@@ -15,7 +15,6 @@
 | Where | What |
 | :--- | :--- |
 | 🌐 [**Live writeup (GitHub Pages)**](https://shwdaniel7.github.io/minecraft-mod-java-loader-analysis/) | Long-form, styled article with detection guidance and YARA rule |
-| ✍️ [**Medium draft**](Medium-DS-001.md) | Condensed storytelling version (~6 min read) + publishing guide |
 | 📁 [**Investigation dossier (Obsidian vault)**](00%20-%20Overview.md) | The full, section-by-section record of the case |
 
 ## 🎯 The case in a nutshell

@@ -146,7 +146,7 @@ Every step is deliberate:
 | Size | 4.87 MB |
 | SHA-256 | `88b49b04b394d30ece4d4a30184d9d6a9ab4d623a1dee0c376a862702013b172` |
 | MD5 | `90a04a2d0584bb42f0ed59032ebb63ee` |
-| VirusTotal | 0/65 (no engine flagged — expected for an encrypted, runtime-decrypted loader) |
+| VirusTotal | 0/65 (no engine flagged — consistent with a runtime-decrypted loader, which keeps most static surface limited to the dropper) |
 | MalwareBazaar | [Sample page](https://bazaar.abuse.ch/sample/88b49b04b394d30ece4d4a30184d9d6a9ab4d623a1dee0c376a862702013b172) |
 
 Extracted JAR structure:
@@ -229,14 +229,25 @@ a hypothesis below.
 
 ## 5. Stage 2 hypotheses {#stage2}
 
+The dropped executable was never run, so everything below is **campaign-level context**, not
+attributed behavior of this sample.
+
+> **Observed (static):** decrypt and drop `p.bin` as `.mc-cache\javaw.exe`; attempt to
+> launch it via PowerShell with a hidden window and UAC elevation.
+>
+> **Not observed:** any post-execution behavior (theft, persistence, exfiltration) — it
+> could not be confirmed without executing or independently analyzing the dropped file.
+
 The threat-intel picture, based on OSINT (community reports on Reddit/Discord) and the
 loader's own behavior:
 
 <div class="callout warn">
   <strong class="label">Hypothesis 1 — Info Stealer</strong>
   <p>
-    The payload most likely steals Discord session tokens, saved browser passwords and
-    cryptocurrency wallets — typical for campaigns that originate in gaming communities.
+    Campaigns that originate in gaming communities have been associated with theft of
+    Discord session tokens, saved browser passwords and cryptocurrency wallets. These
+    behaviors cannot be attributed to this sample's payload without executing or
+    independently analyzing the dropped executable.
   </p>
 </div>
 
@@ -244,19 +255,21 @@ loader's own behavior:
   <strong class="label">Hypothesis 2 — The shared IP is a decoy, not C2</strong>
   <p>
     The IP passed to the victim (<code>163.5.102.220</code>) was framed as a "Minecraft
-    server". A real <em>command-and-control</em> endpoint would not be revealed to the victim;
-    it would be embedded/encrypted inside the payload or in the loader's AES strings and only
-    resolved at runtime. The IP most likely just completes the social-engineering story.
+    server". There was no evidence that it represented the malware's command-and-control
+    infrastructure; a real C2 endpoint would not be revealed to the victim — it would be
+    embedded/encrypted inside the payload or in the loader's AES strings and only resolved
+    at runtime. The IP most likely just completes the social-engineering story.
   </p>
 </div>
 
 <div class="callout danger">
   <strong class="label">Hypothesis 3 — Final objective: extortion</strong>
   <p>
-    The known group pattern is: steal tokens → take over accounts → <strong>psychological
-    extortion</strong> (threaten to expose data or plant fabricated illegal content to family
-    and friends). Because execution was aborted at delivery, this stage was never reached —
-    but the TTPs match community reports precisely.
+    Community reports describe the broader campaign pattern: steal tokens → take over
+    accounts → <strong>psychological extortion</strong> (threaten to expose data or plant
+    fabricated illegal content to family and friends). Because execution was aborted at
+    delivery, this stage was never reached and is not attributed to this payload — it is the
+    known threat context in which this sample was delivered.
   </p>
 </div>
 
