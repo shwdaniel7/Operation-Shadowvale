@@ -1,0 +1,19 @@
+title: "DS-001 | Fake Minecraft Mod Loader"
+description: >-
+  Threat research writeup of a social engineering campaign targeting Minecraft
+  players through Discord. Distribution of a heavily obfuscated Java malware
+  loader disguised as a Minecraft mod.
+author: shwdaniel7
+baseurl: "/minecraft-mod-java-loader-analysis"
+url: "https://shwdaniel7.github.io"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
