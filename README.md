@@ -15,6 +15,7 @@
 | Where | What |
 | :--- | :--- |
 | 🌐 [**Live writeup (GitHub Pages)**](https://shwdaniel7.github.io/minecraft-mod-java-loader-analysis/) | Long-form, styled article with detection guidance and an example YARA rule |
+| ✍️ [**Medium article**](https://shwdaniel.medium.com/i-almost-installed-a-minecraft-mod-it-was-a-malware-loader-e07756e2d4cf) | Condensed storytelling version (~6 min read) |
 | 📁 [**Investigation dossier (Obsidian vault)**](00%20-%20Overview.md) | The full, section-by-section record of the case |
 
 ## 🎯 The case in a nutshell
